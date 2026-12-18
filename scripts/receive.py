@@ -2,7 +2,7 @@ import serial
 
 porta_serial = serial.Serial('COM3', 9600) 
 
-with open('dados_sensores.csv', 'a') as arquivo:
+with open('data/dados_sensores.csv', 'a') as arquivo:
     arquivo.write("batt_voltage,id,bme_pressure,bme_rh,bme_temp,scd30_temp,scd30_rh,scd30_co2,sds_pm25,sds_pm10\n")
     
     while True:

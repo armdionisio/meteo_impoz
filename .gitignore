@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+
+# Sorties de compilation Keil
+*.o
+*.d
+*.axf
+*.map
+*.lst
+*.htm
+*.uvguix.*

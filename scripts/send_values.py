@@ -1,9 +1,10 @@
+import os
 import requests
 import time
 
 # Variables for ThingSpeak
 server = "https://api.thingspeak.com/update"
-apiKey = "G294TLEBZ42P57G0" 
+apiKey = os.environ["THINGSPEAK_API_KEY"]  # chave de escrita, nunca no codigo
 # Get values from the captors
 temperatura = 101
 humidade = 100
